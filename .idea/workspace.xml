@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="f34f78ac-9181-4fb4-91e1-0fac8446897b" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0017360313255832" />
+      <entry key="MS500" value="1.3063885025338742" />
+      <entry key="S2" value="2.4797641394177914" />
+      <entry key="S5" value="5.086172214531971" />
+      <entry key="S10" value="10.125414348961971" />
+      <entry key="S30" value="31.23279614049331" />
+      <entry key="S60" value="53.23935064256409" />
+      <entry key="M2" value="75.72210321058856" />
+      <entry key="M5" value="98.89685683915496" />
+      <entry key="M10" value="109.74300695984896" />
+      <entry key="M15" value="113.85928615593808" />
+      <entry key="M30" value="118.26831831040661" />
+      <entry key="H1" value="120.59182624838087" />
+      <entry key="H2" value="121.78506726560283" />
+      <entry key="H4" value="122.38978852861848" />
+      <entry key="D1" value="122.89791392988192" />
+      <entry key="W1" value="122.98540682974439" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.08172541687565847" />
+      <entry key="MS500" value="0.8983560175701978" />
+      <entry key="S2" value="2.337232311031386" />
+      <entry key="S5" value="5.0163624138215965" />
+      <entry key="S10" value="10.075109742410973" />
+      <entry key="S30" value="31.179379701999775" />
+      <entry key="S60" value="53.19499783667214" />
+      <entry key="M2" value="75.69227756303596" />
+      <entry key="M5" value="98.88220820111239" />
+      <entry key="M10" value="109.73510002872786" />
+      <entry key="M15" value="113.85387200245741" />
+      <entry key="M30" value="118.26553592893613" />
+      <entry key="H1" value="120.59041544857179" />
+      <entry key="H2" value="121.78435686018729" />
+      <entry key="H4" value="122.38943206127325" />
+      <entry key="D1" value="122.89785434187115" />
+      <entry key="W1" value="122.985398312827" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3EJE2ULRBH6nOVvXn3MiEMrtK09" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/home/gatehi/Desktop/react_native-recurly",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-WS-261.24374.125" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f34f78ac-9181-4fb4-91e1-0fac8446897b" name="Changes" comment="" />
+      <created>1779888064501</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779888064501</updated>
+      <workItem from="1779888065700" duration="346000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
