@@ -17,13 +17,6 @@
     --color-destructive: #dc2626;
     --color-subscription: #8fd1bd;
 
-    --fonts-sans: sans-regular;
-    --fonts-sans-light: sans-light;
-    --fonts-sans-medium: sans-medium;
-    --fonts-sans-semibold: sans-semibold;
-    --fonts-sans-bold: sans-bold;
-    --fonts-sans-extrabold: sans-extrabold; 
-
     --spacing-0: 0px;
     --spacing-1: 4px;
     --spacing-2: 8px;
@@ -134,8 +127,13 @@
     }
 
     .upcoming-icon {
-        @apply size-14;
+        @apply size-14 bg-background
     }
+
+    .upcoming-icon-wrap {
+        @apply size-12 rounded-full bg-background items-center justify-center;
+    }
+
 
     .upcoming-price {
         @apply text-lg font-sans-bold text-primary;

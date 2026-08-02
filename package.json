@@ -16,6 +16,8 @@
     "@react-navigation/elements": "^2.6.3",
     "@react-navigation/native": "^7.1.8",
     "clsx": "^2.1.1",
+    "dayjs": "^1.11.21",
+    "days": "^1.1.1",
     "expo": "^57.0.0",
     "expo-constants": "~57.0.7",
     "expo-font": "~57.0.1",
